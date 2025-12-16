@@ -1,3 +1,4 @@
 <resources>
-    <string name="app_name">LR_3_1</string>
+    <string name="app_name">Screen Torch</string>
+    <string name="title_main">Екранний ліхтарик</string>
 </resources>
